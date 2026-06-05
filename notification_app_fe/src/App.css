@@ -1,0 +1,63 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f7fc;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 30px;
+}
+
+.notification-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  padding: 18px;
+  border-radius: 12px;
+  color: white;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.placement {
+  background: linear-gradient(135deg, #2ecc71, #27ae60);
+}
+
+.event {
+  background: linear-gradient(135deg, #3498db, #2980b9);
+}
+
+.result {
+  background: linear-gradient(135deg, #e67e22, #d35400);
+}
+
+.type {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.message {
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+.timestamp {
+  margin-top: 15px;
+  font-size: 13px;
+  opacity: 0.9;
+}
